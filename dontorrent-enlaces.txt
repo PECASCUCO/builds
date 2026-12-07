@@ -1,6 +1,4 @@
-﻿DonTorrent - Enlaces de los botones de descarga
-La web puede pedir verificación al abrir un enlace.
-
+﻿
 PELICULAS
 
 Página 1
