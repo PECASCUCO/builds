@@ -1,0 +1,440 @@
+{
+  "version": 1,
+  "checked": "2026-12-12T12:43+00:00",
+  "channels": [
+    {
+      "id": "dazn-f1",
+      "name": "DAZN F1",
+      "poster": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20F1.png",
+      "links": [
+        {
+          "url": "acestream://d65257bb934b73647374224fd62d836815804be2",
+          "status": "Funciona"
+        }
+      ]
+    },
+    {
+      "id": "dazn-laliga",
+      "name": "DAZN LaLiga",
+      "poster": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20LaLiga.png",
+      "links": [
+        {
+          "url": "acestream://dda5d2cace9bc4cb0918e62bc50d657d4a10496a",
+          "status": "Funciona"
+        }
+      ]
+    },
+    {
+      "id": "m",
+      "name": "M+",
+      "poster": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B.png",
+      "links": [
+        {
+          "url": "acestream://23b457d4c63c686f1b30589487e47343a1ed9225",
+          "status": "Funciona"
+        },
+        {
+          "url": "acestream://67121cbb722b88ce4489717e9a87a26f60184ec9",
+          "status": "Funciona"
+        },
+        {
+          "url": "acestream://fa931cbc87dc9d66fdd30a9644e054b403960056",
+          "status": "Funciona"
+        }
+      ]
+    },
+    {
+      "id": "m-baloncesto",
+      "name": "M+ Baloncesto",
+      "poster": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Baloncesto.png",
+      "links": [
+        {
+          "url": "acestream://97c78b66136c3db93d9e7f330f4aeba0134015b1",
+          "status": "No funciona ahora"
+        }
+      ]
+    },
+    {
+      "id": "m-cine-espanol",
+      "name": "M+ CINE ESPAnOL",
+      "poster": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Cine%20Espa%C3%B1ol.png",
+      "links": [
+        {
+          "url": "acestream://dc044c79fcde8ed69ed4c878643b09f09e7ccb72",
+          "status": "Funciona"
+        },
+        {
+          "url": "acestream://f4e37b63fb042d90528585741a39851af543deca",
+          "status": "Funciona"
+        }
+      ]
+    },
+    {
+      "id": "m-clasicos",
+      "name": "M+ Clasicos",
+      "poster": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Cl%C3%A1sicos.png",
+      "links": [
+        {
+          "url": "acestream://5dc05d8801f1e6834f1f59da2e8f7adc17fa6fd3",
+          "status": "Funciona"
+        }
+      ]
+    },
+    {
+      "id": "m-comedia",
+      "name": "M+ Comedia",
+      "poster": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Comedia.png",
+      "links": [
+        {
+          "url": "acestream://e8cd9088fee41413df360e4539c9e7184a63ffcb",
+          "status": "Funciona"
+        }
+      ]
+    },
+    {
+      "id": "m-deportes",
+      "name": "M+ Deportes",
+      "poster": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Deportes.png",
+      "links": [
+        {
+          "url": "acestream://acb510858f34c3c6fd5f79395b031abd6885c2b3",
+          "status": "Funciona"
+        }
+      ]
+    },
+    {
+      "id": "m-deportes-2",
+      "name": "M+ Deportes 2",
+      "poster": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Deportes%202.png",
+      "links": [
+        {
+          "url": "acestream://3afe1af18f8ff78e9946856911b00c67477052b5",
+          "status": "Funciona"
+        }
+      ]
+    },
+    {
+      "id": "m-deportes-3",
+      "name": "M+ Deportes 3",
+      "poster": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Deportes%203.png",
+      "links": [
+        {
+          "url": "acestream://39fefdecfc953dcf6e7c589739bf486c2e605ed0",
+          "status": "Funciona"
+        }
+      ]
+    },
+    {
+      "id": "m-deportes-4",
+      "name": "M+ Deportes 4",
+      "poster": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Deportes%204.png",
+      "links": [
+        {
+          "url": "acestream://8b5f9d967384afab226dd759e6e9dfaee9993869",
+          "status": "Funciona"
+        }
+      ]
+    },
+    {
+      "id": "m-deportes-5",
+      "name": "M+ Deportes 5",
+      "poster": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Deportes%205.png",
+      "links": [
+        {
+          "url": "acestream://3230cdca852a10325222e3c546e499e31d547a90",
+          "status": "Funciona"
+        }
+      ]
+    },
+    {
+      "id": "m-deportes-6",
+      "name": "M+ Deportes 6",
+      "poster": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Deportes%206.png",
+      "links": [
+        {
+          "url": "acestream://8f982a0d6e3196c12d0034142b65008321150f7c",
+          "status": "Funciona"
+        }
+      ]
+    },
+    {
+      "id": "m-documentales",
+      "name": "M+ Documentales",
+      "poster": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Documentales.png",
+      "links": [
+        {
+          "url": "acestream://3c1b00267a398093848ded743cfdb547e2232216",
+          "status": "Funciona"
+        },
+        {
+          "url": "acestream://6317bdcbe852dce829e5c647cce4da04a7dcb7f5",
+          "status": "Funciona"
+        }
+      ]
+    },
+    {
+      "id": "m-drama",
+      "name": "M+ DRAMA",
+      "poster": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20DRAMA.png",
+      "links": [
+        {
+          "url": "acestream://fc469b1e22f9a75bf7079995876955b9b293ef7e",
+          "status": "Funciona"
+        }
+      ]
+    },
+    {
+      "id": "m-estrenos",
+      "name": "M+ Estrenos",
+      "poster": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Estrenos.png",
+      "links": [
+        {
+          "url": "acestream://984053fd86da52b0085947109f54a882d3177da0",
+          "status": "Funciona"
+        }
+      ]
+    },
+    {
+      "id": "m-golf",
+      "name": "M+ Golf",
+      "poster": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Golf.png",
+      "links": [
+        {
+          "url": "acestream://872608e734992db636eb79426802cd08f4029afb",
+          "status": "Funciona"
+        }
+      ]
+    },
+    {
+      "id": "m-hits",
+      "name": "M+ Hits",
+      "poster": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Hits.png",
+      "links": [
+        {
+          "url": "acestream://0bb012ac0e815b413831687a4a9b61777b3338f4",
+          "status": "Funciona"
+        }
+      ]
+    },
+    {
+      "id": "m-laliga",
+      "name": "M+ LaLiga",
+      "poster": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga%20TV.png",
+      "links": [
+        {
+          "url": "acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7",
+          "status": "Funciona"
+        }
+      ]
+    },
+    {
+      "id": "m-laliga-tv-hypermotion",
+      "name": "M+ LaLiga TV Hypermotion",
+      "poster": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga%20TV%20Hypermotion.png",
+      "links": [
+        {
+          "url": "acestream://568ac81baafba91dc9a28a7554a1dd790fdf0c0d",
+          "status": "Funciona"
+        }
+      ]
+    },
+    {
+      "id": "m-laliga-tv-hypermotion-2",
+      "name": "M+ LaLiga TV Hypermotion 2",
+      "poster": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga%20TV%20Hypermotion%202.png",
+      "links": [
+        {
+          "url": "acestream://cafdd40301fad92c6929960e98b1a6feefcf6f18",
+          "status": "Funciona"
+        }
+      ]
+    },
+    {
+      "id": "m-laliga-tv-hypermotion-3",
+      "name": "M+ LaLiga TV Hypermotion 3",
+      "poster": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga%20TV%20Hypermotion%203.png",
+      "links": [
+        {
+          "url": "acestream://53a950107d72958b7c607583c66e2b0c2132c6ac",
+          "status": "Funciona"
+        }
+      ]
+    },
+    {
+      "id": "m-liga-de-campeones-1-opcion-new-era",
+      "name": "M+ LIGA DE CAMPEONES (1 opcion) --> NEW ERA",
+      "poster": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LIGA%20DE%20CAMPEONES%20%281%20opcion%29%20--%3E%20NEW%20ERA.png",
+      "links": [
+        {
+          "url": "acestream://c16b4fab1f724c94cad92081cbb7fc7c6fe8a2cc",
+          "status": "No funciona ahora"
+        }
+      ]
+    },
+    {
+      "id": "m-liga-de-campeones-10",
+      "name": "M+ Liga de Campeones 10",
+      "poster": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%2010.png",
+      "links": [
+        {
+          "url": "acestream://927ddafbf6c37881023b3a9dec3c4a26480d488f",
+          "status": "Funciona"
+        }
+      ]
+    },
+    {
+      "id": "m-liga-de-campeones-11",
+      "name": "M+ Liga de Campeones 11",
+      "poster": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%2011.png",
+      "links": [
+        {
+          "url": "acestream://41f476ec85da28deeb6492a9804c1d493a884627",
+          "status": "Funciona"
+        }
+      ]
+    },
+    {
+      "id": "m-liga-de-campeones-2",
+      "name": "M+ Liga de Campeones 2",
+      "poster": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%202.png",
+      "links": [
+        {
+          "url": "acestream://338b5de78b0b40a6f9ca3cc0cf9be93341b9ceea",
+          "status": "Funciona"
+        }
+      ]
+    },
+    {
+      "id": "m-liga-de-campeones-3",
+      "name": "M+ Liga de Campeones 3",
+      "poster": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%203.png",
+      "links": [
+        {
+          "url": "acestream://90f7941c6bf7ca4b18084a1dca7bc15b9b179373",
+          "status": "Funciona"
+        }
+      ]
+    },
+    {
+      "id": "m-liga-de-campeones-4",
+      "name": "M+ Liga de Campeones 4",
+      "poster": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%204.png",
+      "links": [
+        {
+          "url": "acestream://6fbab1d8d6bf93c4bc7552714aa3bb54ebf7b661",
+          "status": "Funciona"
+        }
+      ]
+    },
+    {
+      "id": "m-liga-de-campeones-5",
+      "name": "M+ Liga de Campeones 5",
+      "poster": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%205.png",
+      "links": [
+        {
+          "url": "acestream://42464375d3070ef1cbba2e7b2106bf8c80037076",
+          "status": "Funciona"
+        }
+      ]
+    },
+    {
+      "id": "m-liga-de-campeones-6",
+      "name": "M+ Liga de Campeones 6",
+      "poster": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%206.png",
+      "links": [
+        {
+          "url": "acestream://062d160d570b01bcb2b3fb033a0ae5977bbb9beb",
+          "status": "Funciona"
+        }
+      ]
+    },
+    {
+      "id": "m-liga-de-campeones-7",
+      "name": "M+ Liga de Campeones 7",
+      "poster": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%207.png",
+      "links": [
+        {
+          "url": "acestream://57c6c8afe4ec1f7bd652c0ed0e6170c18826aa8a",
+          "status": "Funciona"
+        }
+      ]
+    },
+    {
+      "id": "m-liga-de-campeones-8",
+      "name": "M+ Liga de Campeones 8",
+      "poster": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%208.png",
+      "links": [
+        {
+          "url": "acestream://9732997a3f8e243f8a4b2bb780892909b32f9990",
+          "status": "Funciona"
+        }
+      ]
+    },
+    {
+      "id": "m-liga-de-campeones-9",
+      "name": "M+ Liga de Campeones 9",
+      "poster": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%209.png",
+      "links": [
+        {
+          "url": "acestream://7bd9eb646507e01086eb535511f378a75b8bea63",
+          "status": "Funciona"
+        }
+      ]
+    },
+    {
+      "id": "m-liga-de-campeones-sat-new-era",
+      "name": "M+ LIGA DE CAMPEONES (SAT) --> NEW ERA",
+      "poster": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LIGA%20DE%20CAMPEONES%20%28SAT%29%20--%3E%20NEW%20ERA.png",
+      "links": [
+        {
+          "url": "acestream://afbf2a479c5a5072698139f0f556ef3e77a99bd0",
+          "status": "No funciona ahora"
+        }
+      ]
+    },
+    {
+      "id": "m-originales",
+      "name": "M+ Originales",
+      "poster": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Originales.png",
+      "links": [
+        {
+          "url": "acestream://0364449064d322a1bc0f97d568452053810ef8bc",
+          "status": "Funciona"
+        }
+      ]
+    },
+    {
+      "id": "m-romance",
+      "name": "M+ Romance",
+      "poster": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Romance.png",
+      "links": [
+        {
+          "url": "acestream://c8a8710788e86761c4c702ee5cb7164e2a0e2d7a",
+          "status": "Funciona"
+        }
+      ]
+    },
+    {
+      "id": "m-terror",
+      "name": "M+ Terror",
+      "poster": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Terror.png",
+      "links": [
+        {
+          "url": "acestream://b331dcd389eaf6d4af356245cc0a02a3c478d3ed",
+          "status": "Funciona"
+        }
+      ]
+    },
+    {
+      "id": "m-vamos",
+      "name": "M+ #Vamos",
+      "poster": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20%23Vamos.png",
+      "links": [
+        {
+          "url": "acestream://f35418bcdbdf47c2d88adef411e9ed15cb2ccc38",
+          "status": "Funciona"
+        }
+      ]
+    }
+  ]
+}
